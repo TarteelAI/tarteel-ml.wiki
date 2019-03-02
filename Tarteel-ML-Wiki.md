@@ -1,9 +1,9 @@
-Welcome to the Tarteel-ML wiki! Here, we describe how to get started with downloading, pre-processing, and training models with the Tarteel data.
+Welcome to the Tarteel-ML wiki! Here, we describe how to get started with downloading, pre-processing, and training models with the Tarteel data. Requirements: `python3` and the python packages listed in the `requirements.txt` file.
 
 ## Downloading and Preprocessing the Data
 
 1. Clone the Tarteel-ML repository by running `git clone git@github.com:Tarteel-io/Tarteel-ML.git`
-2. From the main folder, run `download.py -s 1`. 
+2. From the main folder, run `python download.py -s 1` (you may need to replace `python` with `python3`. 
 * The flag `-s` indicates which surah you'd like to download, with `1` corresponding to Surah Al-Fatihah. If no flag is provided, then all surahs will be downloaded 
 3. Run `python audio_preprocessing/generate_features.py -f mfcc -s 1 --local_download_dir "../.audio" --output_dir "../.outputs"` to generate the MFCC coefficents
 * The flag `-f` indicates which format the audio recordings should be preprocessed into. Valid options are `mfcc` or `mel_filter_bank` 
