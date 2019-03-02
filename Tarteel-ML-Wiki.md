@@ -1,4 +1,4 @@
-Welcome to the Tarteel-ML wiki! Here, we describe how to get started with downloading, pre-processing, and training models with the Tarteel data. Requirements: `python3` and the python packages listed in the `requirements.txt` file.
+Welcome to the Tarteel-ML wiki! Here, we describe how to get started with downloading, pre-processing, and training models with the Tarteel data. Requirements: `python3` and the python packages listed in the `environment.yml` file.
 
 ## Downloading and Preprocessing the Data
 
