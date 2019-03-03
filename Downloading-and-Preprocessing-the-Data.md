@@ -11,11 +11,3 @@ Welcome to the Tarteel-ML wiki! Here, we describe how to get started with downlo
 4. Run `python generate_one_hot_encoding.py" -i "../data/data-uthmani.json" -o "../data/one-hot.pkl"`
 * The flag `-i` should correspond to the local directory in which the text of the Quran is saved as a `json` file.
 * The flag `-o` should correspond to the local directory in which the one-hot encodings should be saved as a `pkl` file.
-
-## Training the Machine Learning Algorithms
-
-Take a look at the notebooks in the `training` folder, which contain example architectures for:
-* Classifying gender from recordings, (`Gender Classification Model in Keras.ipynb`)
-* Converting audio recordings to text (`Sequence-to-Sequence Model in Keras.ipynb`)
-
-
