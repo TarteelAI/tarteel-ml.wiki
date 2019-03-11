@@ -28,7 +28,7 @@ We define a similar LSTM sequence-to-sequence model in our file [seq2seq.py](htt
     model = Model([encoder_inputs, decoder_inputs], decoder_outputs)
 ```
 
-Training such sequence-to-sequence models is difficult, so we use a process called teacher forcing to help the neural network. The basic idea is to not only feed the 
+Training such sequence-to-sequence models is difficult, so we use a process called teacher forcing to help the neural network. The basic idea is to not only feed the relevant portion of the audio files, but also the previous character, which makes it a little easier for the model to predict the next character. 
 
 ![Teacher Forcing](https://blog.keras.io/img/seq2seq/seq2seq-inference.png)
 
@@ -40,4 +40,5 @@ Next steps include understanding how to improve the sequence-to-sequence model t
 * How does increasing the latent dimensionality of the LSTM improve results?
 * How does adding more layers to the model improve results?
 * How does increasing the size of the dataset fed into the model improve results?
+* What if we remove teacher forcing?
 * How about other architectures, such as Transformers?
