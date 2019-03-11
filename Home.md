@@ -8,5 +8,6 @@ Welcome to the Tarteel-ML wiki! Check out the pages below to learn about what th
 #### Scripts and Pipelines
 
 * [Downloading and Preprocessing](https://github.com/Tarteel-io/Tarteel-ML/wiki/Downloading-and-Preprocessing-the-Data)
+* [Training a Seq2Seq Model](https://github.com/Tarteel-io/Tarteel-ML/wiki/Training-the-Seq2Seq-Model)
 
 
