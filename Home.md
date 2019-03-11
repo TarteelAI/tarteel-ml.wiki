@@ -2,7 +2,7 @@ Welcome to the Tarteel-ML wiki! Check out the pages below to learn about what th
 
 #### Concepts
 
-* [Sequence-to-sequence Architectures]()
+* [Sequence-to-sequence Architectures](https://github.com/Tarteel-io/Tarteel-ML/wiki/Sequence-to-Sequence-Architectures)
 * MFCC Coefficients
 
 #### Scripts and Pipelines
