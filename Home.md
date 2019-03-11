@@ -1,1 +1,12 @@
-Welcome to the Tarteel-ML wiki!
+Welcome to the Tarteel-ML wiki! Check out the pages below to learn about what the Tarteel-ML team is working on:
+
+#### Concepts
+
+* [Sequence-to-sequence Architectures]()
+* MFCC Coefficients
+
+#### Scripts and Pipelines
+
+* [Downloading and Preprocessing](https://github.com/Tarteel-io/Tarteel-ML/wiki/Downloading-and-Preprocessing-the-Data)
+
+
