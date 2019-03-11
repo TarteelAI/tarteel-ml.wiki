@@ -5,7 +5,7 @@ A common sequence-to-sequence machine learning architecture is based on LSTM enc
 ![Seq2Seq Model](https://blog.keras.io/img/seq2seq/seq2seq-teacher-forcing.png)
 
 We define a similar LSTM sequence-to-sequence model in our file [seq2seq.py](https://github.com/Tarteel-io/Tarteel-ML/blob/master/training/architectures/seq2seq.py):
-```
+```python
     encoder_inputs = Input(shape=(None, num_encoder_tokens))
     encoder = LSTM(latent_dim, return_state=True)
     encoder_outputs, state_h, state_c = encoder(encoder_inputs)
