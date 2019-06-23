@@ -5,7 +5,7 @@ As a sanity check for our architecture, we have trained a model on all of the va
 * Do decently on the test set
 
 # Dataset stats
-A total of 185 ayat very labeled as correct in the [v1 dataset](https://tarteel-static.s3-us-west-2.amazonaws.com/labels/tarteel_v1.0_labeled.csv). We randomly split them into train/validation/test with a 80/10/10 split. Actual file lists are included in the [appendix](). In total, we have the following number of files:
+A total of 185 ayat very labeled as correct in the [v1 dataset](https://tarteel-static.s3-us-west-2.amazonaws.com/labels/tarteel_v1.0_labeled.csv). We randomly split them into train/validation/test with a 80/10/10 split. Actual file lists are included in the [appendix](https://github.com/Tarteel-io/Tarteel-ML/wiki/Fatihah-overfitting-experiment#appendix). In total, we have the following number of files:
 * Train: 149 files
 * Validation: 18 files
 * Test: 18 files
