@@ -1,11 +1,11 @@
-The [tarteel v1 dataset](https://d2sf46268wowyo.cloudfront.net/datasets/tarteel_v1.0.csv) is a snapshot of 25,000 recordings from January 2019. The total duration across these 25,000 recordings amounts to 242618 seconds (67.39 hours), with an average audio length of 9.70 seconds. The recordings themselves are in their original form and are unevaluated - but we have made an [automatically evaluated dataset available](TODO-URL). A manually annotated dataset of over 20,000 ayat will be made available in the new future.
+The [tarteel v1 dataset](https://d2sf46268wowyo.cloudfront.net/datasets/tarteel_v1.0.csv) is a snapshot of 25,000 recordings from January 2019. The total duration across these 25,000 recordings amounts to 242618 seconds (67.39 hours), with an average audio length of 9.70 seconds. The recordings themselves are in their original form and are unevaluated - but we have made an [automatically evaluated dataset available](Tarteel-v1-Dataset#automatic-evaluation). A manually annotated dataset of over 20,000 ayat will be made available in the new future.
 
 Some characteristics of the dataset:
 - This a truly an "ayah-recitation-in-the-wild" kind of dataset, and hence you'll find a good mix of recitation styles, proficiency and speed.
 - Repetition and hesitations are frequent - this is very good from the perspective of real world data but also a challenge that needs to be considered when building an ML system (since the corresponding text has neither of these).
 - An (currently unknown) portion of the dataset currently has the beginning or end of the ayah missing. This is usually in the "continuous" recitation mode where the reciter is reading ayat in a sequence and the action of clicking next is not perfectly aligned with the reciter starting the next ayah.
-- About 33% of the dataset is not actually encoded as `wav` even though the extension is `wav`. This is because the encoding of the recording currently depends on the device on which it was recorded and no transcoding is done on the server side. See [technical notes](TODO-URL) to see commands to detect audio type and convert it into another format.
-- 281 files (\~35 minutes) are absolute (or near absolute silence) - probably because the client was not able to access microphone data. Files are listed in the [appendix](TODO-URL)
+- About 33% of the dataset is not actually encoded as `wav` even though the extension is `wav`. This is because the encoding of the recording currently depends on the device on which it was recorded and no transcoding is done on the server side. See [technical notes](Tarteel-v1-Dataset#technical-notes) to see commands to detect audio type and convert it into another format.
+- 281 files (\~35 minutes) are absolute (or near absolute silence) - probably because the client was not able to access microphone data. Files are listed in the [appendix](Tarteel-v1-Dataset#appendix)
 
 ## Audio encoding heterogeneity 
 ```
